@@ -1,0 +1,11 @@
+{"at": 1, "kind": "request", "id": "r1", "actor": "u1", "audience": "internal-study", "filter": {"region": "east"}}
+{"at": 2, "kind": "deliver", "id": "r1"}
+{"at": 3, "kind": "request", "id": "r2", "actor": "u2", "audience": "internal-study", "filter": {"region": "east", "category": "cooked"}}
+{"at": 4, "kind": "request", "id": "r3", "actor": "u1", "audience": "internal-study", "filter": {"category": "fresh"}}
+{"at": 5, "kind": "publish_revision", "revision": 8, "revise_shop": "f", "from_region": "west", "to_region": "east", "category": "fresh", "revision_scope": [["west", "fresh"], ["east", "fresh"]]}
+{"at": 6, "kind": "request", "id": "r4", "actor": "u1", "audience": "internal-study", "filter": {"region": "west"}}
+{"at": 7, "kind": "deliver", "id": "r2"}
+{"at": 8, "kind": "deliver", "id": "r3"}
+{"at": 9, "kind": "restart"}
+{"at": 10, "kind": "request", "id": "r5", "actor": "u2", "audience": "internal-study", "filter": {"region": "east"}}
+{"at": 11, "kind": "deliver", "id": "r4"}

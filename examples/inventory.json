@@ -1,0 +1,86 @@
+{
+  "rows": [
+    [
+      "a",
+      "east",
+      "cooked",
+      1
+    ],
+    [
+      "b",
+      "east",
+      "cooked",
+      0
+    ],
+    [
+      "c",
+      "east",
+      "cooked",
+      1
+    ],
+    [
+      "d",
+      "east",
+      "fresh",
+      1
+    ],
+    [
+      "e",
+      "west",
+      "cooked",
+      0
+    ],
+    [
+      "f",
+      "west",
+      "fresh",
+      1
+    ],
+    [
+      "g",
+      "west",
+      "fresh",
+      0
+    ],
+    [
+      "h",
+      "west",
+      "fresh",
+      1
+    ],
+    [
+      "d",
+      "east",
+      "fresh",
+      1
+    ],
+    [
+      "f",
+      "west",
+      "cooked",
+      0
+    ]
+  ],
+  "min_subjects": 3,
+  "dimensions": {
+    "region": [
+      "east",
+      "west"
+    ],
+    "category": [
+      "cooked",
+      "fresh"
+    ]
+  },
+  "memberships_public": true,
+  "audience": {
+    "internal-study": [
+      "u1",
+      "u2"
+    ],
+    "pilot": [
+      "u3"
+    ]
+  },
+  "initial_revision": 7
+}
